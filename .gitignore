@@ -1,0 +1,44 @@
+# ========================================
+# UE5 Project .gitignore (Whitelist Style)
+# ========================================
+
+*
+
+!*/
+
+!/.gitignore
+!/.gitattributes
+
+!/*.uproject
+
+!/Source/**
+!/Config/**
+!/Plugins/**
+
+!/Content/**/*.uasset
+!/Content/**/*.umap
+
+!/RawContent/**/*
+
+# Windows
+ehthumbs.db
+Thumbs.db
+# macOS
+.DS_Store
+.DS_Store?
+.AppleDouble
+.LSOverride
+._*
+# Linux
+*~
+.directory
+# Vim
+[._]*.s[a-w][a-z]
+[._]s[a-w][a-z]
+*.un~
+Session.vim
+.netrwhist
+
+.vs/
+.idea/
+*.sln.DotSettings.user
